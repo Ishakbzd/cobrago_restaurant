@@ -29,12 +29,20 @@ environment:
 # versions available, run `flutter pub outdated`.
 dependencies:
   cupertino_icons: ^1.0.8
+  dio: ^5.11.1
+  equatable: ^3.0.0
   flutter:
     sdk: flutter
+  logger: ^2.8.0
+  uuid: ^4.6.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  http_mock_adapter: ^0.6.1
+  integration_test:
+    sdk: flutter
+  mocktail: ^1.0.5
   very_good_analysis: ^10.2.0
 
 # For information on the generic Dart part of this file, see the
