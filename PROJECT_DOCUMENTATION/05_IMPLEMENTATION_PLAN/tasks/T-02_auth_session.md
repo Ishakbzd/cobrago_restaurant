@@ -3,7 +3,7 @@
 | Property | Value |
 | --- | --- |
 | Task | T-02 |
-| Status | DRAFT - plan awaiting owner approval |
+| Status | approved |
 | Mode | plan-task (read-only planning; no application code created) |
 | Planned by | agent session, 2026-12-01 |
 | Depends on | T-00 DONE, T-01 DONE; owner approval of this plan; approval gates below |
